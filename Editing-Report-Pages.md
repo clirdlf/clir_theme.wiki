@@ -30,6 +30,19 @@
 - [ ] Update Google Sheet with redirects
 - [ ] Update Google Sheet that the item has been migrated
 
+## PDFs
+
+To get new PDFs and their thumbnails, most of the time you can just upload the new PDF and a new thumbnail will be generated. However, in some instances the title page wasn't included with the PDF 😦 In these cases you'll need to upload the PDF and in the Media Library, reset the "Feature Image."
+
+- In the Media, select the PDF and then **Edit more details** on the right.
+- Click **Remove featured image**
+- Click **Set featured image**
+- Upload the cover image
+- Click **Set featured image
+- Click **Update**
+
+Now you can add the media file to the page with the "Add Media" button.
+
 ## Atom
 
 - `shift + command + f` - Find all
