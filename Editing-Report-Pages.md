@@ -16,19 +16,19 @@
 
 ## Checklist
 
-[ ] Set the date for the report (Month and Year)
-[ ] Rename Abstract to report name
-[ ] Set correct parent page
-[ ] Fix slug (same as on clir.org, sans `.html`
-[ ] Remove `target="_blank"` from page source
-[ ] Fix footer links
-[ ] Ensure page anchors work (e.g. table of contents, footnotes)
-[ ] Verify links work correctly (update wordpress `id` attribute)
-[ ] Add PDF link with image to the right on abstract page
-[ ] Fix broken images
-[ ] Ensure all page content was migrated
-[ ] Update Google Sheet with redirects
-[ ] Update Google Sheet that the item has been migrated
+- [ ] Set the date for the report (Month and Year)
+- [ ] Rename Abstract to report name
+- [ ] Set correct parent page
+- [ ] Fix slug (same as on clir.org, sans `.html`
+- [ ] Remove `target="_blank"` from page source
+- [ ] Fix footer links
+- [ ] Ensure page anchors work (e.g. table of contents, footnotes)
+- [ ] Verify links work correctly (update wordpress `id` attribute)
+- [ ] Add PDF link with image to the right on abstract page
+- [ ] Fix broken images
+- [ ] Ensure all page content was migrated
+- [ ] Update Google Sheet with redirects
+- [ ] Update Google Sheet that the item has been migrated
 
 ## Atom
 
