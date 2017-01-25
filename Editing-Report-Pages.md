@@ -32,6 +32,6 @@
 
 ## Atom
 
-`shift + command + f` - Find all
-` style="[^\"]*"` - Regex find all style and remove
-` target="_blank"` - Remove all target blank
+- `shift + command + f` - Find all
+- ` style="[^\"]*"` - Regex find all style and remove
+- ` target="_blank"` - Remove all target blank
