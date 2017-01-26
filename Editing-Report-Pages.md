@@ -15,13 +15,13 @@
 - Update Google Sheet
 
 ## For each child page:
-* -give it the right parent
-* -change permalink(without name of parent page!)
-* -change date
-* -If entire page isn’t there, copy and paste from old site to page in visual editor
-* -delete greater than links at both top and bottom
-* -fix footnotes
-* -content page: fix anchor links to different sections on the page
+* give it the right parent
+* change permalink(without name of parent page!)
+* change date
+* If entire page isn’t there, copy and paste from old site to page in visual editor
+* delete greater than links at both top and bottom
+* fix footnotes
+* content page: fix anchor links to different sections on the page
 
 
 ## Checklist
