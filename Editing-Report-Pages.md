@@ -14,7 +14,7 @@
 - **Remove** links back to "List all Reports"
 - Update Google Sheet
 
-# For each child page:
+## For each child page:
 -give it the right parent
 -change permalink(without name of parent page!)
 -change date
