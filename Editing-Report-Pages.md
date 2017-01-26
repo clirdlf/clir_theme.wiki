@@ -20,6 +20,7 @@
 * change date
 * If entire page isn’t there, copy and paste from old site to page in visual editor
 * delete greater than links at both top and bottom
+* remove target=blank
 * fix footnotes
 * content page: fix anchor links to different sections on the page
 
