@@ -23,6 +23,7 @@
 * remove target=blank
 * fix footnotes
 * content page: fix anchor links to different sections on the page
+* remove any style= if it's there
 
 
 ## Checklist
