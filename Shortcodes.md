@@ -1,6 +1,8 @@
 WordPress comes with a lot of already built-in short codes that allow you to easily add functionality to web pages. Check out the WordPress Codex for the [built-in shortcodes](https://codex.wordpress.org/Shortcode).
 
-On top of these, CLIR/DLF has additional shortcodes for our specific needs.
+You also have access to the [MageeWP Pro](https://www.mageewp.com/magee-shortcode-guide.html#usage) shortcodes.
+
+If that weren't enough of these, CLIR/DLF has additional shortcodes for our specific needs.
 
 * \[community_calendar\]
 * \[email\]
@@ -32,3 +34,11 @@ On the page, this will be rewritten as
 ```
 
 But will appear on the page (and function) as an email link.
+
+## Recent Publications
+
+This shortcode generates code to display recent reports. By default it will display all reports.
+
+```
+[recent_publications count="" sort_order="desc" sort_column="post_date"][/recent_publications]
+```
