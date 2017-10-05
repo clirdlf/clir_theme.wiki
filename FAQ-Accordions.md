@@ -8,7 +8,7 @@ For a general template for a two-column accordion, use this:
     [ms_accordion style="simple" type="1" class="" id=""]
        
             [ms_accordion_item title="The label on the dropdown" icon="fa-picture-o" status="close"]
-                The content for the anser
+                The content for the anwser
             [/ms_accordion_item]
      
     [/ms_accordion]
@@ -19,7 +19,7 @@ For a general template for a two-column accordion, use this:
     [ms_accordion style="simple" type="1" class="" id=""]
         
             [ms_accordion_item title="The label on the dropdown" icon="fa-picture-o" status="close"]
-                The content for the anser
+                The content for the anwser
             [/ms_accordion_item]
   
     [/ms_accordion]
