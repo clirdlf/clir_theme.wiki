@@ -1,3 +1,5 @@
+The [full Documentation](https://demo.mageewp.com/magee-shortcodes-demo/timeline-shortcode/) includes example usage (click on the **Get the code**)
+
 ## From Scratch
 
 - Open the page you want to add a timeline to and click on the **Magee Shortcodes Pro** button to launch the interface to start the shortcode wizard.
