@@ -1,1 +1,1 @@
-Because of the way in which the shortcode is added, it's important that the PDF for the report is added to the page through the interface (not uploaded to the media gallery and then added to the page).
+> **Note:** Because of the way in which the shortcode is added, it's important that the PDF for the report is added to the page through the interface (not uploaded to the media gallery and then added to the page).
